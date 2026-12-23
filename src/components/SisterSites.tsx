@@ -1,6 +1,7 @@
 /**
- * Cross-site strip linking the sister projects (the "0 Series") plus MarketMover.
- * The same bar lives at the top of the sister sites so they point at one another.
+ * Cross-site strip linking the sister projects (the "0 Series") plus MarketMover
+ * and Daniel Tomaro's portfolio. The same bar lives at the top of the sister
+ * sites so they point at one another.
  * Self-contained inline styles — no global CSS needed.
  */
 const SITES: { key: string; label: string; href: string; logo?: string }[] = [
@@ -73,6 +74,29 @@ export default function SisterSites({ active }: { active: "afl" | "nrl" | "footb
           </a>
         )
       )}
+      <span
+        aria-hidden
+        style={{ color: "var(--muted,#93a0bd)", fontWeight: 700, fontSize: ".7rem", padding: "0 2px" }}
+      >
+        ·
+      </span>
+      <a
+        href="https://danieltomaro.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Daniel Tomaro (opens in a new tab)"
+        style={{
+          display: "inline-flex",
+          alignItems: "center",
+          whiteSpace: "nowrap",
+          padding: "3px 9px",
+          borderRadius: 999,
+          color: "var(--muted,#93a0bd)",
+          fontWeight: 600,
+        }}
+      >
+        danieltomaro.com
+      </a>
     </div>
   );
 }
